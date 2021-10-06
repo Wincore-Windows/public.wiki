@@ -1,1 +1,1 @@
-Welcome to the public wiki!
+Welcome to the Home page of the wiki in the public repository!
